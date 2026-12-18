@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLUE WAVE BEACON — progressive news aggregator updated daily." />
+  <title>BLUE WAVE BEACON</title>
+  <link rel="canonical" href="https://bluewavebeacon.com/" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="alternate" type="application/rss+xml" title="BLUE WAVE BEACON RSS" href="feed.xml" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0d2247" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BLUE WAVE BEACON — Progressive News, Updated Daily" />
+  <meta property="og:description" content="A Drudge-style aggregator for progressive and independent news, updated daily." />
+  <meta property="og:url" content="https://bluewavebeacon.com/" />
+  <meta property="og:image" content="https://bluewavebeacon.com/assets/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="BLUE WAVE BEACON — Progressive News, Updated Daily" />
+  <meta name="twitter:description" content="A Drudge-style aggregator for progressive and independent news, updated daily." />
+  <meta name="twitter:image" content="https://bluewavebeacon.com/assets/logo.png" />
+  <script>
+    // When the page is restored from the browser's back/forward cache (e.g. tapping a
+    // story then hitting Back), force a fresh load so visitors never see a stale old
+    // edition of the homepage instead of today's update.
+    window.addEventListener("pageshow", function (e) { if (e.persisted) location.reload(); });
+  </script>
+</head>
+<body>
+
+<header id="site-header">
+  <a href="index.html" id="site-title-link">
+    <img src="assets/logo.png" alt="Blue Wave Beacon logo" id="site-logo" />
+    <span id="site-title"><span>BLUE WAVE</span> BEACON</span>
+  </a>
+  <div id="site-tagline">Progressive News · Updated Daily</div>
+  <nav id="header-nav">
+    <a href="index.html">Home</a>
+    <a href="donations.html">💙 Donate</a>
+    <a href="about.html">About</a>
+    <a href="feed.xml">RSS Feed</a>
+    <a href="archive.html">📅 Archive</a>
+    <a href="merch.html">🛍️ Merch</a>
+    <a href="https://bsky.app" target="_blank" rel="noopener noreferrer">🦋 Bluesky</a>
+  </nav>
+</header>
+
+<div id="follow-bar">
+  <span>Follow Us</span>
+  <a href="https://bsky.app/profile/bluewavebeacon.com" target="_blank" rel="noopener noreferrer">🦋 Bluesky</a>
+  <a href="https://instagram.com/bluewavebeacon" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+  <a href="https://x.com/bluewavebeacon" target="_blank" rel="noopener noreferrer">𝕏 X</a>
+</div>
+
+<div id="breaking-banner" style="display:none">
+  <span class="label">BREAKING</span>
+  <span id="breaking-text"></span>
+</div>
+
+<div id="timestamp-bar">
+  Last updated: December 18, 2026 — 09:50 AM ET &nbsp;|&nbsp; 🌊 BLUE WAVE BEACON &nbsp;|&nbsp; Progressive news, curated daily
+</div>
+
+<main id="main-wrapper">
+
+  <!-- AD SLOT (replace with Google AdSense tag) -->
+  <div class="ad-slot">Advertisement — <a href="donations.html">Support us instead</a></div>
+
+  <!-- CATEGORY NAV -->
+  <nav id="category-nav">
+    <a href="index.html" class="active">All Stories</a>
+    <a href="politics.html">Politics &amp; Democracy</a>
+    <a href="climate.html">Climate &amp; Environment</a>
+    <a href="economy.html">Economy &amp; Labor</a>
+  </nav>
+
+  <!-- SEARCH BAR -->
+  <div id="search-bar">
+    <input type="text" id="headline-search" placeholder="🔍 Search headlines..." />
+  </div>
+
+  <!-- QUOTE OF THE DAY -->
+  <div id="quote-box">
+    <div class="quote-label">Quote of the Day</div>
+    <div class="quote-text">"Injustice anywhere is a threat to justice everywhere."</div>
+    <div class="quote-author">— Martin Luther King Jr.</div>
+  </div>
+
+  <div id="top-story">
+  <div class="top-label">&#9733; Top Story</div>
+  <h1><a href="https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates" target="_blank" rel="noopener noreferrer">Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live</a></h1>
+  <div class="source-badge">The Guardian US</div>
+  <div class="share-buttons" style="justify-content:center">
+    <a href="https://bsky.app/intent/compose?text=Trump%20says%20he%20has%20%E2%80%98nothing%20to%20hide%E2%80%99%20as%20Congress%20overrides%20veto%20on%20release%20of%20Epstein%20files%20%E2%80%93%20US%20politics%20live%20https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates" target="_blank" rel="noopener noreferrer" title="Share on Bluesky">🦋</a>
+    <a href="https://twitter.com/intent/tweet?text=Trump%20says%20he%20has%20%E2%80%98nothing%20to%20hide%E2%80%99%20as%20Congress%20overrides%20veto%20on%20release%20of%20Epstein%20files%20%E2%80%93%20US%20politics%20live&url=https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates" target="_blank" rel="noopener noreferrer" title="Share on X">𝕏</a>
+    <a href="https://www.threads.net/intent/post?text=Trump%20says%20he%20has%20%E2%80%98nothing%20to%20hide%E2%80%99%20as%20Congress%20overrides%20veto%20on%20release%20of%20Epstein%20files%20%E2%80%93%20US%20politics%20live%20https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates" target="_blank" rel="noopener noreferrer" title="Share on Threads">@</a>
+  </div>
+</div>
+
+  <div id="columns">
+    <div class="column"><div class="column-title">TOP STORIES</div>
+<a href="https://www.cbsnews.com/video/lutnick-takes-on-lawmakers-probing-nvidia-chip-smuggling-scandal-thats-not-nice/" target="_blank" rel="noopener noreferrer" class="news-link headline-big">Lutnick takes on lawmakers probing Nvidia chip smuggling scandal: &quot;That&#x27;s not nice&quot;<span class="source">CBS News</span></a>
+<a href="https://www.cbsnews.com/video/clashes-spark-in-israel-as-netanyahu-fuels-anti-government-protests/" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">Clashes spark in Israel as Netanyahu fuels anti-government protests<span class="source">CBS News</span></a>
+<a href="https://www.cbsnews.com/video/trump-administration-reawakens-ire-over-epstein-files-as-lutnick-faces-grilling-on-nvidia/" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">Trump administration reawakens ire over Epstein files as Lutnick faces grilling on Nvidia<span class="source">CBS News</span></a>
+<a href="https://abcnews.com/video/139034775/" target="_blank" rel="noopener noreferrer" class="news-link">WATCH:  Music teacher gets life-changing Grammys surprise<span class="source">ABC News</span></a>
+<a href="https://www.theguardian.com/us-news/2026/dec/18/florida-daycare-infant-racoon-death-parents" target="_blank" rel="noopener noreferrer" class="news-link">Florida parents of baby killed by raccoon at unlicensed daycare say they are ‘heartbroken’<span class="source">The Guardian US</span></a>
+<a href="https://www.cbsnews.com/video/inside-finlands-underground-city-of-nuclear-bunkers/" target="_blank" rel="noopener noreferrer" class="news-link">Inside Finland&#x27;s underground city of nuclear bunkers<span class="source">CBS News</span></a>
+<a href="https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078" target="_blank" rel="noopener noreferrer" class="news-link">Crimean Bridge shut down following reported overnight attack<span class="source">ABC News</span></a>
+<a href="https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/" target="_blank" rel="noopener noreferrer" class="news-link">Heiress tied to pardon controversy appeared at Trump&#x27;s G20 dinner<span class="source">CBS News</span></a>
+<a href="https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090" target="_blank" rel="noopener noreferrer" class="news-link">Luigi Mangione to be sentenced for killing of UnitedHealthcare CEO<span class="source">ABC News</span></a>
+<a href="https://abcnews.com/US/profound-sadness-funeral-set-jie-cai-jacky-liang/story?id=139003262" target="_blank" rel="noopener noreferrer" class="news-link">Funeral set for Jie Cai Liang amid national outrage over fatal subway beating<span class="source">ABC News</span></a>
+<a href="https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing" target="_blank" rel="noopener noreferrer" class="news-link">These NYC tenants are fighting to save their homes from demolition – and to protect public housing nationwide<span class="source">The Guardian US</span></a>
+<a href="https://www.vox.com/advice/513742/make-christmas-holidays-more-fun-meaningful-joyful" target="_blank" rel="noopener noreferrer" class="news-link">4 low-lift ways to feel more connected to your family during holiday gatherings<span class="source">Vox</span></a>
+<a href="https://www.vox.com/advice/514284/christmas-non-religious-celebrations" target="_blank" rel="noopener noreferrer" class="news-link">How to find the “true meaning” of Christmas if you don’t believe in God<span class="source">Vox</span></a>
+<a href="https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response" target="_blank" rel="noopener noreferrer" class="news-link">First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response<span class="source">The Guardian US</span></a>
+<a href="https://www.theguardian.com/us-news/2026/dec/18/us-immigration-afghanistan-shaban-ali-rafat" target="_blank" rel="noopener noreferrer" class="news-link">He sought refuge in the US after fighting for Afghan human rights. Then ICE arrested him<span class="source">The Guardian US</span></a>
+<a href="https://www.vox.com/politics/514827/supreme-court-trump-carroll-immunity" target="_blank" rel="noopener noreferrer" class="news-link">The Supreme Court is wasting its time on Donald Trump’s personal legal problems<span class="source">Vox</span></a>
+<a href="https://www.vox.com/future-perfect/514814/hiv-reservoirs-atlas-ai-cure-treatment" target="_blank" rel="noopener noreferrer" class="news-link">HIV can hide in the body for decades. Scientists are now mapping where it lives.<span class="source">Vox</span></a>
+<a href="https://www.ms.now/opinion/trump-veto-override-epstein-files-republicans" target="_blank" rel="noopener noreferrer" class="news-link">The historic override of Trump’s veto shows he’s in decline<span class="source">MS NOW</span></a>
+</div>
+    <div class="column"><div class="column-title">POLITICS & DEMOCRACY</div>
+<a href="https://talkingpointsmemo.com/news/montana-citizens-united-wisconsin-supreme-court" target="_blank" rel="noopener noreferrer" class="news-link headline-big">The Mind Behind the Montana Citizens United Plan Thinks He’s Found a Judge-Proof Loophole<span class="source">Talking Points Memo</span></a>
+<a href="https://talkingpointsmemo.com/the-brief/andy-ogles-house-colleagues-put-out-detailed-accounting-of-his-alleged-misdeeds-refer-him-for-possible-prosecution" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">Andy Ogles’ House Colleagues Put Out Detailed Accounting of His Alleged Misdeeds, Refer Him for Possible Prosecution<span class="source">Talking Points Memo</span></a>
+<a href="https://talkingpointsmemo.com/news/a-neo-nazi-attack-on-a-mosque-brought-to-you-by-x-the-everything-app" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">A Neo-Nazi Attack on a Mosque, Brought to You by X, the Everything App<span class="source">Talking Points Memo</span></a>
+<a href="https://talkingpointsmemo.com/news/cruz-schiff-wnba-valkyries-dei" target="_blank" rel="noopener noreferrer" class="news-link">Cruz Blocks Schiff Resolution Congratulating WNBA Champions Due to ‘DEI’ Content<span class="source">Talking Points Memo</span></a>
+<a href="https://talkingpointsmemo.com/where-things-stand/turns-out-lutnicks-attempt-at-shock-and-awe-rang-incredibly-hollow" target="_blank" rel="noopener noreferrer" class="news-link">Turns Out Lutnick’s Attempt At Shock and Awe Rang Incredibly Hollow<span class="source">Talking Points Memo</span></a>
+<a href="https://www.dailykos.com/stories/2026/12/18/800143544/media/elon-musk-artificial-ike-barinholtz/" target="_blank" rel="noopener noreferrer" class="news-link">Actor reflects on playing ‘alien’ Elon Musk<span class="source">Daily Kos</span></a>
+<a href="https://www.dailykos.com/stories/2026/12/18/800143639/news/us-population-grew-at-slowest-recorded-rate-after-trumps-immigration-crackdown/" target="_blank" rel="noopener noreferrer" class="news-link">US population grew at slowest recorded rate amid Trump’s immigration crackdown<span class="source">Daily Kos</span></a>
+<a href="https://www.dailykos.com/stories/2026/12/18/800143641/cartoon/epsteins-monster/" target="_blank" rel="noopener noreferrer" class="news-link">Epstein’s monster<span class="source">Daily Kos</span></a>
+<a href="https://www.dailykos.com/stories/2026/12/17/800143666/news/trump-epstein-files-veto-breaks-maga/" target="_blank" rel="noopener noreferrer" class="news-link">‘Beyond disgust’: Trump’s Epstein files veto breaks MAGA<span class="source">Daily Kos</span></a>
+<a href="https://www.dailykos.com/stories/2026/12/17/800143624/cartoon/ghosts-of-pedos-past/" target="_blank" rel="noopener noreferrer" class="news-link">Ghosts of pedos past<span class="source">Daily Kos</span></a>
+<a href="https://www.rawstory.com/donald-trump-pet-projects/" target="_blank" rel="noopener noreferrer" class="news-link">Trump&#x27;s New Year&#x27;s Eve power grab lands before judge who already ruled against him: WaPo<span class="source">Raw Story</span></a>
+<a href="https://www.rawstory.com/gop-tired-of-trump-new/" target="_blank" rel="noopener noreferrer" class="news-link">Republicans now &#x27;eager to show&#x27; they&#x27;re &#x27;tired&#x27; of Trump: GOP lawmaker<span class="source">Raw Story</span></a>
+<a href="https://www.rawstory.com/trump-epstein-2678775811/" target="_blank" rel="noopener noreferrer" class="news-link">Trump boxes himself into existential &#x27;lose-lose situation&#x27; with Epstein gamble: analysis<span class="source">Raw Story</span></a>
+<a href="https://www.rawstory.com/lutnick-bessent-war-new/" target="_blank" rel="noopener noreferrer" class="news-link">Cabinet catfight escalates as Bessent&#x27;s rival leaves trail of breadcrumbs: DC insider<span class="source">Raw Story</span></a>
+<a href="https://www.rawstory.com/trump-rubio-cuba-hegseth-new/" target="_blank" rel="noopener noreferrer" class="news-link">Secret war planning underway in Hegseth&#x27;s Pentagon as mystery flights triple: report<span class="source">Raw Story</span></a>
+<a href="https://www.politicususa.com/p/todd-blanche-melts-down-on-fox-news" target="_blank" rel="noopener noreferrer" class="news-link">Todd Blanche Melts Down On Fox News Over Epstein Files 2.0<span class="source">Politicus USA</span></a>
+<a href="https://www.politicususa.com/p/elizabeth-warren-demolishes-howard" target="_blank" rel="noopener noreferrer" class="news-link">Elizabeth Warren Demolishes Howard Lutnick In Front Of The Entire Country<span class="source">Politicus USA</span></a>
+<a href="https://www.politicususa.com/p/trump-handed-historic-defeat-as-house" target="_blank" rel="noopener noreferrer" class="news-link">Trump Handed Historic Defeat As House Overrides His Epstein Files 2 Veto<span class="source">Politicus USA</span></a>
+</div>
+    <div class="column"><div class="column-title">INVESTIGATION & ANALYSIS</div>
+<a href="https://www.propublica.org/article/cdc-vitamin-k-shot-refusals-data" target="_blank" rel="noopener noreferrer" class="news-link headline-big">The CDC Has Started Tracking Vitamin K Shot Refusals. Lawmakers Say It’s Not Enough.<span class="source">ProPublica</span></a>
+<a href="https://www.propublica.org/article/dan-patrick-texas-higher-education" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">Dan Patrick Pushed to Take Power Away From Colleges and Universities in Texas. His Efforts May Be Hard to Undo.<span class="source">ProPublica</span></a>
+<a href="https://www.propublica.org/article/utah-compact-immigrants-ice-detention" target="_blank" rel="noopener noreferrer" class="news-link headline-medium">Utah Leaders Promised a Refuge for Immigrants. They’ve Aided Trump’s Mass Deportation Effort.<span class="source">ProPublica</span></a>
+<a href="https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles" target="_blank" rel="noopener noreferrer" class="news-link">“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence<span class="source">ProPublica</span></a>
+<a href="https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement" target="_blank" rel="noopener noreferrer" class="news-link">Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme<span class="source">ProPublica</span></a>
+<a href="https://theintercept.com/2026/12/18/2028-democratic-presidential-candidate-progressives/" target="_blank" rel="noopener noreferrer" class="news-link">The Left Doesn’t Have a Presidential Candidate. Yet.<span class="source">The Intercept</span></a>
+<a href="https://theintercept.com/2026/12/18/iran-war-suicide-air-force-nigel-pajakowski/" target="_blank" rel="noopener noreferrer" class="news-link">“We Are Killing Kids”: Air Force Member Died by Suicide After Coming Home From Iran War<span class="source">The Intercept</span></a>
+<a href="https://theintercept.com/2026/12/17/eisenkot-netanyahu-israel-change-democrats/" target="_blank" rel="noopener noreferrer" class="news-link">The New York Times Is Eagerly Laundering a Post-Netanyahu Israel<span class="source">The Intercept</span></a>
+<a href="https://theintercept.com/2026/12/17/ice-orr-teen-custody-indefinite-detention-trump/" target="_blank" rel="noopener noreferrer" class="news-link">The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped<span class="source">The Intercept</span></a>
+<a href="https://theintercept.com/2026/12/17/alex-pretti-charges-raymundo-gutierrez/" target="_blank" rel="noopener noreferrer" class="news-link">Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota<span class="source">The Intercept</span></a>
+<a href="https://www.motherjones.com/politics/2026/12/national-parks-guns-restrictions-rules-loosened-trump-administration/" target="_blank" rel="noopener noreferrer" class="news-link">Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces<span class="source">Mother Jones</span></a>
+<a href="https://www.motherjones.com/politics/2026/12/trump-sent-military-lawyers-to-immigration-courts-theyve-ordered-more-than-10000-deportations/" target="_blank" rel="noopener noreferrer" class="news-link">Trump Sent Military Lawyers to Immigration Courts. They’ve Ordered More Than 10,000 Deportations.<span class="source">Mother Jones</span></a>
+<a href="https://www.motherjones.com/politics/2026/12/ice-missouri-dhs-deportations-st-louis-photo-photoessay-constantine-bertha/" target="_blank" rel="noopener noreferrer" class="news-link">ICE’s “Shadow Surge” Hits Missouri<span class="source">Mother Jones</span></a>
+<a href="https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/" target="_blank" rel="noopener noreferrer" class="news-link">Congress Overrides Trump’s Veto of Epstein Files Bill<span class="source">Mother Jones</span></a>
+<a href="https://www.motherjones.com/politics/2026/12/lutnick-is-apparently-okay-with-nvidia-policing-itself/" target="_blank" rel="noopener noreferrer" class="news-link">Lutnick Is Apparently Okay With Nvidia Policing Itself<span class="source">Mother Jones</span></a>
+<a href="https://www.thenation.com/article/politics/democrats-iowa-maga-purge/" target="_blank" rel="noopener noreferrer" class="news-link">How Iowa Defected From MAGA<span class="source">The Nation</span></a>
+<a href="https://www.thenation.com/article/society/tech-outages-washington/" target="_blank" rel="noopener noreferrer" class="news-link">More Tech Outages Are Coming. Here’s What Washington Must Do.<span class="source">The Nation</span></a>
+<a href="https://www.thenation.com/article/politics/ny-young-republican-gala-dispatch/" target="_blank" rel="noopener noreferrer" class="news-link">The Young Republicans Don’t Know What to Do Now<span class="source">The Nation</span></a>
+</div>
+  </div>
+
+  <section id="substack-section">
+  <div class="section-header" style="background:linear-gradient(135deg,#ff6719,#ff9a3d);color:white;font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:9px 16px;border-radius:4px 4px 0 0;">
+    📰 From Our Substack Contributors
+  </div>
+  <div class="column" style="border-radius:0 0 4px 4px;">
+    <a href="https://heathercoxrichardson.substack.com/p/december-17-2026" target="_blank" rel="noopener noreferrer" class="news-link">December 17, 2026<span class="source">Heather Cox Richardson</span></a>
+
+<a href="https://heathercoxrichardson.substack.com/p/politics-chat-december-17-2026-7cb" target="_blank" rel="noopener noreferrer" class="news-link">Politics Chat, December 17, 2026<span class="source">Heather Cox Richardson</span></a>
+
+<a href="https://heathercoxrichardson.substack.com/p/a-huge-deal" target="_blank" rel="noopener noreferrer" class="news-link">A Huge Deal<span class="source">Heather Cox Richardson</span></a>
+
+<a href="https://heathercoxrichardson.substack.com/p/politics-chat-december-17-2026" target="_blank" rel="noopener noreferrer" class="news-link">Politics Chat, December 17, 2026<span class="source">Heather Cox Richardson</span></a>
+
+<a href="https://heathercoxrichardson.substack.com/p/december-16-2026" target="_blank" rel="noopener noreferrer" class="news-link">December 16, 2026<span class="source">Heather Cox Richardson</span></a>
+
+<a href="https://robertreich.substack.com/p/abolish-the-filibuster" target="_blank" rel="noopener noreferrer" class="news-link">Abolish the Filibuster!<span class="source">Robert Reich</span></a>
+
+<a href="https://robertreich.substack.com/p/trumps-fall-from-power" target="_blank" rel="noopener noreferrer" class="news-link">Trump’s Fall from Power<span class="source">Robert Reich</span></a>
+
+<a href="https://robertreich.substack.com/p/why-we-need-medicare-for-all" target="_blank" rel="noopener noreferrer" class="news-link">Why We Need Medicare for All<span class="source">Robert Reich</span></a>
+
+<a href="https://robertreich.substack.com/p/office-hours-hope-for-2027" target="_blank" rel="noopener noreferrer" class="news-link">Office Hours: Hope?<span class="source">Robert Reich</span></a>
+
+  </div>
+</section>
+
+  <!-- BLUESKY SECTION -->
+  <section id="bluesky-section">
+    <div class="section-header">
+      <span class="bsky-icon">🦋</span>
+      TRENDING ON BLUESKY — PROGRESSIVE VOICES
+    </div>
+    <div id="bluesky-trending"><span class="trend-label">Trending:</span>
+<a class="trend-tag" href="https://bsky.app/search?q=Epstein%20files%20release" target="_blank" rel="noopener noreferrer">Epstein files release</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Avengers%3A%20Doomsday%20reviews" target="_blank" rel="noopener noreferrer">Avengers: Doomsday reviews</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Zelensky%20calls%20Trump%20claim%20nonsense" target="_blank" rel="noopener noreferrer">Zelensky calls Trump claim nonsense</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Senators%20question%20Howard%20Lutnick" target="_blank" rel="noopener noreferrer">Senators question Howard Lutnick</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Burnham%27s%20House%20of%20Lords%20plan" target="_blank" rel="noopener noreferrer">Burnham&#x27;s House of Lords plan</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Bluesky%20launches%20post%20editing%20beta" target="_blank" rel="noopener noreferrer">Bluesky launches post editing beta</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Home%20Christmas%20tree%20decorating" target="_blank" rel="noopener noreferrer">Home Christmas tree decorating</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Daniela%20Amodei%20richest%20self-made%20woman" target="_blank" rel="noopener noreferrer">Daniela Amodei richest self-made woman</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Boreen%20daily%20trivia%20scores" target="_blank" rel="noopener noreferrer">Boreen daily trivia scores</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Elder%20millennials%20meme" target="_blank" rel="noopener noreferrer">Elder millennials meme</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Possible%20US%20military%20Cuba%20operation" target="_blank" rel="noopener noreferrer">Possible US military Cuba operation</a>
+<a class="trend-tag" href="https://bsky.app/search?q=Six%20Republicans%20cast%20no%20votes" target="_blank" rel="noopener noreferrer">Six Republicans cast no votes</a>
+</div>
+    <div id="bluesky-grid">
+      <div class="bsky-post">
+  <div class="bsky-author">Alexandria Ocasio-Cortez <span class="bsky-handle">@aoc.bsky.social</span></div>
+  <div class="bsky-text">Today I am announcing my intention to run for the United States Senate in 2028.</div>
+  <div class="bsky-meta">
+    <span>❤️ 82,529</span>
+    <span>🔁 12,123</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:p7gxyfr5vii5ntpwo7f6dhe2/post/3n45vv3zxws2v" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+<div class="bsky-post">
+  <div class="bsky-author">George Conway ⚖️🇺🇸 <span class="bsky-handle">@gtconway.bsky.social</span></div>
+  <div class="bsky-text">It’s worth recalling at moments like these that America gave control of its arsenal of thermonuclear weapons to this lunatic.</div>
+  <div class="bsky-meta">
+    <span>❤️ 4,188</span>
+    <span>🔁 847</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:4lx6nur5wstwoc4wtgj56kyu/post/3n4s6pcm6d32c" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+<div class="bsky-post">
+  <div class="bsky-author">Robert Reich <span class="bsky-handle">@rbreich.bsky.social</span></div>
+  <div class="bsky-text">SNAP is a lifeline for workers in low-wage jobs.
+
+Meanwhile, CEOs are paid 325x as much as the typical worker.
+
+Don’t be angry at people using food stamps.
+
+Be angry at the corporations paying them so little that they need them.</div>
+  <div class="bsky-meta">
+    <span>❤️ 3,190</span>
+    <span>🔁 1,269</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:4u3hwe3p7oy3hoy3amlw7rp2/post/3n4vmbuzcsn2n" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+<div class="bsky-post">
+  <div class="bsky-author">Marc Elias <span class="bsky-handle">@marcelias.bsky.social</span></div>
+  <div class="bsky-text">Alaska Republicans’ probe into Democrat Mary Peltola’s U.S. Senate campaign found no evidence of criminal wrongdoing and has been closed – marking the end of another GOP ploy to challenge her victory.
+www.democracydocket.com/news-alerts/...</div>
+  <div class="bsky-meta">
+    <span>❤️ 2,837</span>
+    <span>🔁 663</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:pjiafkey2cokiupsxpswqlk7/post/3n4tcjh6b2k2g" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+<div class="bsky-post">
+  <div class="bsky-author">ProPublica <span class="bsky-handle">@propublica.org</span></div>
+  <div class="bsky-text">The government doesn’t track how often immigration officers detain U.S. citizens. 
+
+So ProPublica did. 
+
+We’ve found more than 500 Americans who were held against their will during this Trump administration.
+
+(Published Oct.)</div>
+  <div class="bsky-meta">
+    <span>❤️ 2,089</span>
+    <span>🔁 1,173</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:k4jt6heuiamymgi46yeuxtpt/post/3n4vttddsia2z" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+<div class="bsky-post">
+  <div class="bsky-author">emptywheel <span class="bsky-handle">@emptywheel.bsky.social</span></div>
+  <div class="bsky-text">@jamellebouie.net is absolutely right. But it behooves us to blame all this on Stephen Miller in the immediate turn, bc if we can get rid of Miller we save untold lives.</div>
+  <div class="bsky-meta">
+    <span>❤️ 778</span>
+    <span>🔁 197</span>
+    <a class="bsky-link" href="https://bsky.app/profile/did:plc:bbp2b224lro3bfnzcqwwnkfo/post/3n4voivvgyk2g" target="_blank" rel="noopener noreferrer">View on Bluesky →</a>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE SECTION -->
+  <section id="youtube-section">
+  <div class="section-header" style="background:linear-gradient(135deg,#b91c1c,#ef4444);color:white;font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:9px 16px;border-radius:4px 4px 0 0;">
+    📺 Progressive Voices on YouTube
+  </div>
+  <div id="yt-grid">
+    <a class="yt-card" href="https://www.youtube.com/watch?v=_sMxLZyhOiw" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/_sMxLZyhOiw/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ MeidasTouch</span>
+  <span class="yt-title">SCOTUS SHOCKING Ruling Allows Texas to FORCE the Protestant 10 Commandments in All Public Schools!</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/watch?v=uT_C3MjUgXg" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/uT_C3MjUgXg/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ Brian Tyler Cohen</span>
+  <span class="yt-title">OMG: Trump FALLS APART amid Epstein fallout | Another Day</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/watch?v=LP2kdSK6M-Q" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/LP2kdSK6M-Q/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ The Young Turks</span>
+  <span class="yt-title">TYT Live Live Stream</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/shorts/6kDcOLk0SHc" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/6kDcOLk0SHc/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ David Pakman Show</span>
+  <span class="yt-title">The fear of defying Trump is rapidly disappearing #shorts</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/watch?v=wx3GtFmac1A" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/wx3GtFmac1A/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ Secular Talk</span>
+  <span class="yt-title">WATCH: US Soldier QUITS Military Over TRUMP’S T*RRORISM | The Kyle Kulinski Show</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/shorts/HzAjZrz3a4Q" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/HzAjZrz3a4Q/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ The Majority Report</span>
+  <span class="yt-title">Tim Pool on Earth&#x27;s trajectory</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/watch?v=2Fo2JQ1sb64" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/2Fo2JQ1sb64/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ Glenn Kirschner</span>
+  <span class="yt-title">From Lutnick to Epstein: Trump&#x27;s Presidency is Imploding!</span>
+</a>
+<a class="yt-card" href="https://www.youtube.com/shorts/n2j26GREi58" target="_blank" rel="noopener noreferrer">
+  <img class="yt-thumb" src="https://i.ytimg.com/vi/n2j26GREi58/mqdefault.jpg" alt="" loading="lazy" />
+  <span class="yt-channel">▶ More Perfect Union</span>
+  <span class="yt-title">Google tried to force AI into schools. They got hit with a $1 billion fine instead.</span>
+</a>
+  </div>
+</section>
+
+  <!-- SOURCES -->
+  <div id="sources-bar">
+    <h3>Our Sources</h3>
+    <div class="sources-list">
+      <a class="source-pill" href="https://www.theguardian.com/us-news/rss" target="_blank" rel="noopener noreferrer">The Guardian US</a>
+<a class="source-pill" href="https://www.huffpost.com/section/front-page/feed" target="_blank" rel="noopener noreferrer">HuffPost</a>
+<a class="source-pill" href="https://www.vox.com/rss/index.xml" target="_blank" rel="noopener noreferrer">Vox</a>
+<a class="source-pill" href="https://news.google.com/rss/search?q=site:cnn.com/politics&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" target="_blank" rel="noopener noreferrer">CNN</a>
+<a class="source-pill" href="https://www.ms.now/rss" target="_blank" rel="noopener noreferrer">MS NOW</a>
+<a class="source-pill" href="https://feeds.abcnews.com/abcnews/topstories" target="_blank" rel="noopener noreferrer">ABC News</a>
+<a class="source-pill" href="https://www.cbsnews.com/latest/rss/main" target="_blank" rel="noopener noreferrer">CBS News</a>
+<a class="source-pill" href="https://talkingpointsmemo.com/feed" target="_blank" rel="noopener noreferrer">Talking Points Memo</a>
+<a class="source-pill" href="https://www.dailykos.com/blogs/main.rss" target="_blank" rel="noopener noreferrer">Daily Kos</a>
+<a class="source-pill" href="https://www.rawstory.com/feed/" target="_blank" rel="noopener noreferrer">Raw Story</a>
+<a class="source-pill" href="https://www.politicususa.com/feed" target="_blank" rel="noopener noreferrer">Politicus USA</a>
+<a class="source-pill" href="https://www.thedailybeast.com/arc/outboundfeeds/rss/" target="_blank" rel="noopener noreferrer">The Daily Beast</a>
+<a class="source-pill" href="https://www.propublica.org/feeds/propublica/main" target="_blank" rel="noopener noreferrer">ProPublica</a>
+<a class="source-pill" href="https://theintercept.com/feed/?lang=en" target="_blank" rel="noopener noreferrer">The Intercept</a>
+<a class="source-pill" href="https://www.motherjones.com/feed/" target="_blank" rel="noopener noreferrer">Mother Jones</a>
+<a class="source-pill" href="https://www.thenation.com/feed/?post_type=article" target="_blank" rel="noopener noreferrer">The Nation</a>
+<a class="source-pill" href="https://slate.com/feeds/all.rss" target="_blank" rel="noopener noreferrer">Slate</a>
+<a class="source-pill" href="https://www.salon.com/feed/" target="_blank" rel="noopener noreferrer">Salon</a>
+<a class="source-pill" href="https://newrepublic.com/rss.xml" target="_blank" rel="noopener noreferrer">The New Republic</a>
+<a class="source-pill" href="https://jacobin.com/feed" target="_blank" rel="noopener noreferrer">Jacobin</a>
+<a class="source-pill" href="https://www.theatlantic.com/feed/all/" target="_blank" rel="noopener noreferrer">The Atlantic</a>
+<a class="source-pill" href="https://www.commondreams.org/rss.xml" target="_blank" rel="noopener noreferrer">Common Dreams</a>
+<a class="source-pill" href="https://www.alternet.org/feeds/feed.rss" target="_blank" rel="noopener noreferrer">AlterNet</a>
+<a class="source-pill" href="https://truthout.org/feed/" target="_blank" rel="noopener noreferrer">Truthout</a>
+<a class="source-pill" href="https://www.democracynow.org/democracynow.rss" target="_blank" rel="noopener noreferrer">Democracy Now</a>
+<a class="source-pill" href="https://insideclimatenews.org/feed/" target="_blank" rel="noopener noreferrer">Inside Climate News</a>
+<a class="source-pill" href="https://grist.org/feed/" target="_blank" rel="noopener noreferrer">Grist</a>
+    </div>
+  </div>
+
+  <!-- AD SLOT BOTTOM -->
+  <div class="ad-slot">Advertisement</div>
+
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="donations.html">Donate</a>
+    <a href="about.html">About</a>
+    <a href="feed.xml">RSS</a>
+    <a href="mailto:contact@bluewavebeacon.com">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
+    <a href="merch.html">Merch Store</a>
+    <a href="archive.html">Archive</a>
+  </div>
+  <div>
+    &copy; 2026 BLUE WAVE BEACON &mdash; Independent progressive journalism aggregator.<br/>
+    All linked articles belong to their respective publishers.
+  </div>
+</footer>
+
+<script>
+// Show breaking banner if a ?breaking= param is set
+const params = new URLSearchParams(location.search);
+if (params.get('breaking')) {
+  document.getElementById('breaking-banner').style.display = 'block';
+  document.getElementById('breaking-text').textContent = decodeURIComponent(params.get('breaking'));
+}
+
+// Headline search
+document.getElementById('headline-search').addEventListener('input', function (e) {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll('.news-link').forEach(function (link) {
+    const text = link.textContent.toLowerCase();
+    link.classList.toggle('search-hidden', q.length > 0 && !text.includes(q));
+  });
+});
+
+// Register service worker for PWA
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(function () {});
+}
+</script>
+</body>
+</html>
